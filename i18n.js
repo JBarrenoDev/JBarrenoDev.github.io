@@ -54,7 +54,7 @@
     "lvl.luau": "Which level?",
     "tech.git": "Git and GitHub",
     "tech.luau": "Luau, for Roblox",
-    "stack.extra": "Also: English B1, team work planning with Scrum and direct customer contact.",
+    "stack.extra": "Also: English B1, team work planning with Scrum, and the organisation to combine training and work.",
 
     // ---- proyectos ----
     "projects.title": "Projects",
