@@ -39,7 +39,7 @@
     "tl.1.when": "Now",
     "tl.1.what": "Higher Diploma in Web Development",
     "tl.1.where": "IES Pedro Espinosa, Antequera",
-    "tl.2.when": "Since May 2025",
+    "tl.2.when": "May 2025 – 20 December 2026",
     "tl.2.what": "Delivery driver at Telepizza",
     "tl.2.where": "Customer service and supporting the team at peak hours",
     "tl.3.when": "March 2025",
