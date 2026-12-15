@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Panel de la pelu · Colmillos y Garras</title>
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="../css/estilos.css">
+<link rel="stylesheet" href="../css/panel.css">
+</head>
+<body class="panel">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../">
+      <span class="badge"><img src="../img/logo-icono.png" alt=""></span>
+      <span><b>Colmillos y Garras</b><small>Panel de la pelu</small></span>
+    </a>
+    <nav class="panel-nav" aria-label="Panel">
+      <a href="../" class="btn btn-line">Ver la web</a>
+      <a href="#/" class="btn btn-line" data-solo-sesion hidden>Entradas</a>
+      <button class="btn btn-line" type="button" id="restablecer" data-solo-demo hidden>Restablecer demo</button>
+      <button class="btn btn-salir" type="button" id="salir" data-solo-sesion hidden>Cerrar sesión</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap panel-main" id="vista" aria-live="polite">
+  <p class="tarjeta">Cargando…</p>
+</main>
+<footer class="pie-panel">
+  <div class="wrap">
+    <p>Colmillos y Garras · Peluquería canina · Valdemorillo</p>
+    <p id="pie-sesion" hidden></p>
+  </div>
+</footer>
+<script type="module" src="../js/admin.js"></script>
+</body>
+</html>
