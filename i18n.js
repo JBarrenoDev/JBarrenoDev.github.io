@@ -26,7 +26,7 @@
 
     // ---- portada ----
     "hero.status": "Looking for an internship or my first developer job",
-    "hero.lead": "Junior web developer. I’m finishing a Higher Diploma in Web Development in Antequera, Spain. I code in Java, JavaScript and PHP, and in my free time I build games in Roblox.",
+    "hero.lead": "Junior web developer. I trained in Web Application Development in Antequera, Spain. I code in Java, JavaScript and PHP, and in my free time I develop video games with Luau.",
     "hero.cvMain": "Download CV in English",
     "hero.cvAlt": "Descargar CV en español",
 
@@ -39,7 +39,7 @@
     "tl.1.when": "Now",
     "tl.1.what": "Higher Diploma in Web Development",
     "tl.1.where": "IES Pedro Espinosa, Antequera",
-    "tl.2.when": "Since May 2025",
+    "tl.2.when": "May 2025 – 20 December 2026",
     "tl.2.what": "Delivery driver at Telepizza",
     "tl.2.where": "Customer service and supporting the team at peak hours",
     "tl.3.when": "March 2025",

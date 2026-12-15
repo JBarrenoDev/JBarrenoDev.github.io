@@ -121,12 +121,12 @@ h1, h2, h3 { margin: 0; font-weight: 800; }
 .ana__layer--white { position: relative; color: var(--bone); mix-blend-mode: normal; }
 
 /* entrada: los dos colores llegan desde lejos y se juntan */
-.hero.is-loading .ana__layer--red  { transform: translate(-14px, 0); transition: none; }
-.hero.is-loading .ana__layer--blue { transform: translate(14px, 0); transition: none; }
+.hero.is-loading .ana__layer--red  { transform: translate(-24px, 0); transition: none; }
+.hero.is-loading .ana__layer--blue { transform: translate(24px, 0); transition: none; }
 .hero.is-loading .ana__layer--white { opacity: 0; }
 .hero.is-entering .ana__layer--red,
-.hero.is-entering .ana__layer--blue { transition: transform .6s cubic-bezier(.2, .8, .2, 1); }
-.ana__layer--white { transition: opacity .35s .15s; }
+.hero.is-entering .ana__layer--blue { transition: transform 2.2s cubic-bezier(.25, .6, .25, 1); }
+.ana__layer--white { transition: opacity .6s .2s; }
 
 .hero__foot {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: end;
