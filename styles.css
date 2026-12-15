@@ -113,19 +113,20 @@ h1, h2, h3 { margin: 0; font-weight: 800; }
 .ana__layer--red, .ana__layer--blue {
   position: absolute; inset: 0;
   mix-blend-mode: screen;
+  opacity: .6;
   transition: transform .25s ease-out;
 }
-.ana__layer--red  { color: var(--red);  transform: translate(calc(-1 * var(--dx) - 7px), calc(-1 * var(--dy))); }
-.ana__layer--blue { color: var(--blue); transform: translate(calc(var(--dx) + 7px), var(--dy)); }
+.ana__layer--red  { color: var(--red);  transform: translate(calc(-1 * var(--dx) - 2px), calc(-1 * var(--dy))); }
+.ana__layer--blue { color: var(--blue); transform: translate(calc(var(--dx) + 2px), var(--dy)); }
 .ana__layer--white { position: relative; color: var(--bone); mix-blend-mode: normal; }
 
 /* entrada: los dos colores llegan desde lejos y se juntan */
-.hero.is-loading .ana__layer--red  { transform: translate(-60vw, 0); transition: none; }
-.hero.is-loading .ana__layer--blue { transform: translate(60vw, 0); transition: none; }
+.hero.is-loading .ana__layer--red  { transform: translate(-14px, 0); transition: none; }
+.hero.is-loading .ana__layer--blue { transform: translate(14px, 0); transition: none; }
 .hero.is-loading .ana__layer--white { opacity: 0; }
 .hero.is-entering .ana__layer--red,
-.hero.is-entering .ana__layer--blue { transition: transform 1.1s cubic-bezier(.2, .8, .2, 1); }
-.ana__layer--white { transition: opacity .5s .7s; }
+.hero.is-entering .ana__layer--blue { transition: transform .6s cubic-bezier(.2, .8, .2, 1); }
+.ana__layer--white { transition: opacity .35s .15s; }
 
 .hero__foot {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: end;
@@ -264,8 +265,8 @@ h1, h2, h3 { margin: 0; font-weight: 800; }
 }
 @media (max-width: 520px) {
   .hero__name { font-size: 23vw; }
-  .ana__layer--red  { transform: translate(-4px, 0); }
-  .ana__layer--blue { transform: translate(4px, 0); }
+  .ana__layer--red  { transform: translate(-1px, 0); }
+  .ana__layer--blue { transform: translate(1px, 0); }
   .tech { grid-template-columns: 1fr; gap: 4px; }
   .game__media { box-shadow: 6px 6px 0 var(--blue); }
 }

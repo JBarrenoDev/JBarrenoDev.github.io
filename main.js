@@ -3,7 +3,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// ===== Portada: el rojo y el azul llegan desde los lados y se juntan =====
+// ===== Portada: el rojo y el azul se juntan con un efecto 3D suave =====
 const hero = document.querySelector(".hero");
 const ana = document.querySelector(".ana");
 
@@ -20,8 +20,8 @@ if (!reduceMotion) {
     const r = hero.getBoundingClientRect();
     const x = (e.clientX - r.left) / r.width - 0.5;
     const y = (e.clientY - r.top) / r.height - 0.5;
-    ana.style.setProperty("--dx", `${x * 18}px`);
-    ana.style.setProperty("--dy", `${y * 10}px`);
+    ana.style.setProperty("--dx", `${x * 6}px`);
+    ana.style.setProperty("--dy", `${y * 3}px`);
   });
   hero.addEventListener("pointerleave", () => {
     ana.style.setProperty("--dx", "0px");
