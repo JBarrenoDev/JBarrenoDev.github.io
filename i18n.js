@@ -26,7 +26,7 @@
 
     // ---- portada ----
     "hero.status": "Looking for an internship or my first developer job",
-    "hero.lead": "Junior web developer. I’m finishing a Higher Diploma in Web Development in Antequera, Spain. I code in Java, JavaScript and PHP, and in my free time I build games in Roblox.",
+    "hero.lead": "Junior web developer. I trained in Web Application Development in Antequera, Spain. I code in Java, JavaScript and PHP, and in my free time I develop video games with Luau.",
     "hero.cvMain": "Download CV in English",
     "hero.cvAlt": "Descargar CV en español",
 
