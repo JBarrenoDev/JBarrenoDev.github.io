@@ -35,7 +35,7 @@
     "about.title": "About me",
     "about.big": "I like building things people actually use, from the database to the very last button.",
     "about.p1": "I’m finishing the Higher Technician Diploma in Web Application Development at IES Pedro Espinosa. I work with Java, JavaScript and PHP, use Git every day, and in class we work as a team with Scrum.",
-    "about.p2": "I combine my studies with a customer-facing job, which has taught me to stay organised and to communicate clearly. <span class=\"todo\">[Add something of your own: what hooks you on coding, what you’re looking for, what you enjoy away from the computer.]</span>",
+    "about.p2": "I combine my studies with a customer-facing job, which has taught me to stay organised and to communicate clearly. In programming nothing stands still. What you learn today changes tomorrow, and I’ve learned to see that as an advantage.",
     "about.timeline": "Timeline",
     "tl.1.when": "Now",
     "tl.1.what": "Higher Diploma in Web Development",
