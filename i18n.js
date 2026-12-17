@@ -35,7 +35,8 @@
     "about.title": "About me",
     "about.big": "I like building things people actually use, from the database to the very last button.",
     "about.p1": "I’m finishing the Higher Technician Diploma in Web Application Development at IES Pedro Espinosa. I work with Java, JavaScript and PHP, use Git every day, and in class we work as a team with Scrum.",
-    "about.p2": "I combine my studies with a customer-facing job, which has taught me to stay organised and to communicate clearly. In programming nothing stands still. What you learn today changes tomorrow, and I’ve learned to see that as an advantage.",
+    "about.p2": "I combine my studies with a customer-facing job, which has taught me to stay organised and to communicate clearly.",
+    "about.p3": "In programming nothing stands still. What you learn today changes tomorrow, and I’ve learned to see that as an advantage.",
     "about.timeline": "Timeline",
     "tl.1.when": "Now",
     "tl.1.what": "Higher Diploma in Web Development",
@@ -62,8 +63,6 @@
     "projects.lead": "What I’ve built during my studies. The code is on my GitHub.",
     "project.cyg.name": "Colmillos y Garras",
     "project.cyg.desc": "Live website for a dog grooming salon with a blog the owner edits from a private panel: login, post CRUD and photo uploads. Open the demo and try editing it yourself.",
-    "project.name": "Project name",
-    "project.desc": "What problem it solves and which part you built.",
 
     // ---- juegos ----
     "games.title": "My Roblox games",
