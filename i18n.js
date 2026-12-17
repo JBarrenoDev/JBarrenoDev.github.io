@@ -26,6 +26,7 @@
 
     // ---- portada ----
     "hero.status": "Looking for an internship or my first developer job",
+    "hero.hook": "Behind everything I build there's one question: <em>what if it could be better?</em>",
     "hero.lead": "Junior web developer. I trained in Web Application Development in Antequera, Spain. I code in Java, JavaScript and PHP, and in my free time I develop video games with Luau.",
     "hero.cvMain": "Download CV in English",
     "hero.cvAlt": "Descargar CV en español",

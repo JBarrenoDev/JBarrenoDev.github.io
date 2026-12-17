@@ -132,6 +132,12 @@ h1, h2, h3 { margin: 0; font-weight: 800; }
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: end;
   border-top: 1px solid var(--rule); padding-top: 28px;
 }
+.hero__hook {
+  max-width: 36ch; margin: 0 0 14px;
+  font: 800 clamp(1.5rem, 2.8vw, 2.25rem)/1.1 var(--display);
+  text-transform: uppercase; letter-spacing: .01em; color: var(--bone);
+}
+.hero__hook em { font-style: normal; color: var(--blue-soft); }
 .hero__lead { max-width: 52ch; margin: 0; font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: var(--fog); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
