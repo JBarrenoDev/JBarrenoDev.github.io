@@ -29,6 +29,14 @@ if (!reduceMotion) {
   });
 }
 
+// ===== Si una sección no tiene nada dentro, no se enseña (ni su enlace del menú) =====
+[["proyectos", ".project"], ["juegos", ".game"]].forEach(([id, item]) => {
+  const sec = document.getElementById(id);
+  if (!sec || sec.querySelector(item)) return;
+  sec.remove();
+  document.querySelectorAll(`a[href="#${id}"]`).forEach((a) => a.closest("li")?.remove() ?? a.remove());
+});
+
 // ===== Menú: marca la sección que se está viendo =====
 const links = document.querySelectorAll(".nav__links a");
 const navObs = new IntersectionObserver(

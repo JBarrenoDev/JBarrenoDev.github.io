@@ -81,7 +81,10 @@
   }
 
   // el texto de cada opción está en i18n.js como rb.<id> y rb.<id>.sub
-  const MENU = ["about", "stack", "projects", "games", "contact", "cv", "exit"].map((id) => ({ id }));
+  // si no hay proyectos o juegos en la web, su opción tampoco sale aquí
+  const MENU = ["about", "stack", "projects", "games", "contact", "cv", "exit"]
+    .filter((id) => (id !== "projects" || $(".project")) && (id !== "games" || $(".game")))
+    .map((id) => ({ id }));
   const ROT = [-3, 2, -5, 1, -2, 3, -4];
   const OFF = [0, -40, 10, -60, -20, 20, -10];
 
