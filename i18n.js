@@ -66,7 +66,6 @@
 
     // ---- juegos ----
     "games.title": "My Roblox games",
-    "games.lead": "Games I design and build in Roblox Studio.",
     "game.video": "A short clip of the game goes here",
     "game.slime.name": "Slime Rush",
     "game.slime.alt": "Slime Rush screenshot: an avatar with a vacuum in front of the Big Slime",
