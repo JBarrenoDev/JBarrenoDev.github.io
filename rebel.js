@@ -72,7 +72,7 @@
       stack: $$(".tech").map((li) => ({ name: txt(".tech__name", li), lvl: txt(".tech__lvl", li), n: +($(".meter", li)?.dataset.level || 0), red: li.classList.contains("tech--red") })),
       extra: txt(".stack__extra"),
       projects: $$(".project").map((li) => ({ title: txt(".project__title", li), desc: txt(".project__desc", li), tech: txt(".project__tech", li), href: $("a", li)?.href })),
-      games: $$(".game").map((g) => ({ name: txt(".game__name", g), desc: txt(".game__body p", g), tags: $(".game__tags", g)?.innerHTML || "", href: $(".btn--red", g)?.getAttribute("href") || "#", media: $(".game__media video, .game__media img", g)?.outerHTML || "" })),
+      games: $$(".game").map((g) => ({ name: txt(".game__name", g), desc: txt(".game__body p", g), tags: $(".game__tags", g)?.innerHTML || "", href: $(".btn--red", g)?.getAttribute("href") || "#", play: txt(".btn--red", g), media: $(".game__media video, .game__media img", g)?.outerHTML || "" })),
       mail: $(".contact__mail")?.textContent.trim(),
       github: "https://github.com/JBarrenoDev",
       linkedin: $("[data-linkedin]")?.href || "",
@@ -107,7 +107,7 @@
         return c.games.map((g) => `<article class="rb-x rb-game">
             <div class="rb-game__media">${g.media || esc(T("game.video"))}</div>
             <h3>${esc(g.name)}</h3><p>${esc(g.desc)}</p><p>${g.tags}</p>
-            <a class="rb-play" href="${esc(g.href)}" target="_blank" rel="noopener">${esc(T("game.play"))}</a></article>`).join("");
+            <a class="rb-play" href="${esc(g.href)}" target="_blank" rel="noopener">${esc(g.play || T("game.play"))}</a></article>`).join("");
       case "contact":
         return `<p class="rb-x">${esc(T("contact.lead"))}</p>
           <p class="rb-x"><a class="rb-mail" href="mailto:${esc(c.mail)}">${esc(c.mail)}</a></p>

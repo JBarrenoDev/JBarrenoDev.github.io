@@ -66,11 +66,12 @@
 
     // ---- juegos ----
     "games.title": "My Roblox games",
-    "games.lead": "I made these myself in Roblox Studio. Watch a clip and, if you like it, jump in and play.",
     "game.video": "A short clip of the game goes here",
-    "game.name": "Game name",
-    "game.desc": "What it is, what makes it fun and what you programmed.",
-    "game.tags": "<span class=\"todo\">Genre</span>, made with Luau",
+    "game.slime.name": "Slime Rush",
+    "game.slime.alt": "Slime Rush screenshot: an avatar with a vacuum in front of the Big Slime",
+    "game.slime.desc": "You vacuum up slimes, steal moulds from the Big Slime and build a farm of creatures that earn money even while you’re offline. I designed the game (mechanics, economy and visual style) and led its development in phases, using AI to write the Luau code.",
+    "game.slime.tags": "Incremental simulator with a touch of tycoon, made with Luau.",
+    "game.soon": "Coming soon to Roblox",
     "game.play": "Play on Roblox",
 
     // ---- contacto ----
@@ -119,6 +120,7 @@
   document.querySelectorAll("[data-i18n]").forEach((el) => (ES[el.dataset.i18n] = el.textContent));
   document.querySelectorAll("[data-i18n-html]").forEach((el) => (ES[el.dataset.i18nHtml] = el.innerHTML));
   document.querySelectorAll("[data-i18n-aria]").forEach((el) => (ES[el.dataset.i18nAria] = el.getAttribute("aria-label")));
+  document.querySelectorAll("[data-i18n-alt]").forEach((el) => (ES[el.dataset.i18nAlt] = el.alt));
   ES["meta.title"] = document.title;
   const metaDesc = document.querySelector('meta[name="description"]');
   ES["meta.desc"] = metaDesc?.content || "";
@@ -136,6 +138,7 @@
     document.querySelectorAll("[data-i18n]").forEach((el) => (el.textContent = t(el.dataset.i18n)));
     document.querySelectorAll("[data-i18n-html]").forEach((el) => (el.innerHTML = t(el.dataset.i18nHtml)));
     document.querySelectorAll("[data-i18n-aria]").forEach((el) => el.setAttribute("aria-label", t(el.dataset.i18nAria)));
+    document.querySelectorAll("[data-i18n-alt]").forEach((el) => (el.alt = t(el.dataset.i18nAlt)));
     document.title = t("meta.title");
     if (metaDesc) metaDesc.content = t("meta.desc");
     // enlaces de CV: el principal va al CV del idioma elegido, el alternativo al otro
