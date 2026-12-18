@@ -62,6 +62,7 @@
     "projects.title": "Projects",
     "projects.lead": "What I’ve built during my studies. The code is on my GitHub.",
     "project.cyg.name": "Colmillos y Garras",
+    "project.code": "View the code on GitHub",
     "project.cyg.desc": "Live website for a dog grooming salon with a blog the owner edits from a private panel: login, post CRUD and photo uploads. Open the demo and try editing it yourself.",
 
     // ---- juegos ----

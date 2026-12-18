@@ -195,7 +195,7 @@ h1, h2, h3 { margin: 0; font-weight: 800; }
 .projects__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
 .project__link {
   display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr) minmax(0, 2fr); gap: 24px; align-items: baseline;
-  padding: 28px 0; border-bottom: 1px solid var(--rule); text-decoration: none;
+  padding: 28px 0; text-decoration: none;
   transition: padding .2s, background-color .2s;
 }
 .project__link:hover { background: var(--panel); padding-left: 16px; padding-right: 16px; }
@@ -203,6 +203,13 @@ h1, h2, h3 { margin: 0; font-weight: 800; }
 .project__title { font: 800 clamp(1.6rem, 3vw, 2.4rem)/1 var(--display); text-transform: uppercase; }
 .project__desc { color: var(--fog); }
 .project__tech { color: var(--blue-soft); font-size: .9rem; text-align: right; }
+.project { border-bottom: 1px solid var(--rule); }
+.project__code {
+  display: inline-block; margin: -14px 0 24px; color: var(--blue-soft); font-weight: 600; font-size: .95rem;
+  text-decoration: underline; text-underline-offset: 4px;
+}
+.project__code::after { content: " →"; }
+.project__code:hover { color: #fff; }
 
 /* ================= Juegos (el lado rojo) ================= */
 .games {
